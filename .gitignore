@@ -886,6 +886,11 @@ venv.bak/
 data/
 datasets/
 
+# Essential project manifests
+!package.json
+!package-lock.json
+!tsconfig.json
+
 # ===== CUSTOM PROJECT FILES =====
 # Add any project-specific ignores here
 config/secrets.yml
